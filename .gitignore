@@ -1,2 +1,5 @@
 # Pinned Hugo binary (see README.md)
 /bin/
+
+# Hugo build cache
+/resources/_gen/
