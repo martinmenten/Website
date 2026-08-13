@@ -55,18 +55,27 @@ Building writes into `public/`, which is a checkout of the
 *inside* that directory.
 
 ```sh
-# 1. Generate the site into public/
+# 1. Put public/ on a branch — submodules check out detached, which blocks pushing
+cd public && git checkout master && git pull && cd ..
+
+# 2. Generate the site into public/
 ./bin/hugo
 
-# 2. Publish it — this is what actually updates the live site
+# 3. Publish it — this is what actually updates the live site
 cd public
 git add -A
 git commit -m "Build after <month year> changes."
 git push
 
-# 3. Record the new build in this repo
+# 4. Record the new build in this repo
 cd ..
 git add public
 git commit -m "Updated to newest subproject commit."
 git push
+```
+
+If a commit was already made while detached, move the branch onto it, then push:
+
+```sh
+cd public && git checkout -B master <commit> && git push origin master
 ```
