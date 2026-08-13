@@ -26,7 +26,7 @@ subtitle = ""
  css_class = ""
 +++
 <p align="center">
-<img src="images/AIforVision_February2025.jpg" alt="The AI for Vision Group in February 2025." style="max-width: 80%; height: auto;"/>
+<img src="images/AIforVision_March2026.jpg" alt="The AI for Vision Group in March 2026." style="max-width: 80%; height: auto;"/>
 </p>
 
 I lead the AI for Vision group that focuses on the development and application of machine learning algorithms for the fields of medical imaging and ophthalmology. We are particularly interested in weakly and self-supervised learning to address data scarcity in healthcare and the integration of multimodal clinical data with medical images.
