@@ -28,7 +28,7 @@ abstract = "**Background and purpose:** Anatomical changes during external beam 
 summary = "*Radiotherapy and Oncology, 2019*"
 
 # Digital Object Identifier (DOI)
-doi = "0.1016/j.radonc.2019.12.010"
+doi = "10.1016/j.radonc.2019.12.010"
 
 # Is this a featured publication? (true/false)
 featured = true
